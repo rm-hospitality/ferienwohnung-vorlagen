@@ -1,6 +1,6 @@
 # Ferienwohnung Vorlagen: kostenlose Checklisten und Rechner für Gastgeber
 
-Kostenlose, frei nutzbare Vorlagen für alle, die eine Ferienwohnung vermieten: Reinigungscheckliste, Hausordnung, Ausstattungs-Checkliste, Willkommensmappe, Nachrichtenvorlagen für Gäste und ein Mindestpreis-Rechner pro Nacht. Aus der Praxis von [RM Hospitality](https://www.rm-hospitality.de/ratgeber?utm_source=github&utm_medium=tool&utm_campaign=parasite-seo-2611), Bamberg. Wir betreuen rund 70 Ferienwohnungen in Deutschland, Österreich und Italien.
+Kostenlose, frei nutzbare Vorlagen für alle, die eine Ferienwohnung vermieten: Reinigungscheckliste, Hausordnung, Ausstattungs-Checkliste, Willkommensmappe, Nachrichtenvorlagen für Gäste und ein Mindestpreis-Rechner pro Nacht. Aus der Praxis von [RM Hospitality](https://www.rm-hospitality.de/ratgeber?utm_source=github&utm_medium=tool&utm_campaign=parasite-seo-2611), Bamberg. Wir haben 92 verwaltete Einheiten in Deutschland und Österreich (Stand November 2026).
 
 **Direkt nutzen:** https://rm-hospitality.github.io/ferienwohnung-vorlagen/
 
